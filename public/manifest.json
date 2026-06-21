@@ -1,0 +1,26 @@
+{
+    "name": "PUMP",
+    "short_name": "PUMP",
+    "start_url": "/",
+    "background_color": "#f5f7fb",
+    "theme_color": "#0f4c81",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "/icons/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icons/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "/icons/icon-maskable.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
